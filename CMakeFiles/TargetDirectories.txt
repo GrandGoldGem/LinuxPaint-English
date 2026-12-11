@@ -1,0 +1,12 @@
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/linux-paint.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/appimage.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/package.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/package_source.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/edit_cache.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/rebuild_cache.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/list_install_components.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/install.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/install/local.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/install/strip.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/linux-paint_autogen_timestamp_deps.dir
+/home/night/Documents/Linux-Paint-0.1.0/CMakeFiles/linux-paint_autogen.dir
